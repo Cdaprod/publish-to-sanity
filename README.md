@@ -1,3 +1,10 @@
+<!-- cdaprod:branding:start -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo.svg#gh-light-mode-only" alt="Cdaprod/" width="80%">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo-dark.svg#gh-dark-mode-only" alt="Cdaprod/" width="80%">
+</p>
+<!-- cdaprod:branding:end -->
+
 Ensuring that your Markdown files are correctly converted and published to Sanity.io in alignment with your post schema is crucial for maintaining data integrity and enabling effective querying with GROQ. Below, I’ll guide you through enhancing your setup to ensure proper formatting, accurate data mapping, and optimal query capabilities.
 
 Overview
